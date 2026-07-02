@@ -1,0 +1,40 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+    --primary-color:white;
+    --secondary-color:pink;
+    --primary-font-color:brown;
+    --secondary-font-color:black;
+}
+body{
+    background-color: var(--primary-color);
+    color: var(--primary-font-color);
+}
+html{
+    font-size: 18px;
+}
+h1{
+    font-size: 1rem;
+
+}
+.parent{
+    font-size: 12px;
+}
+p{
+    width: 50vw;+
+   background-color:var(--secondary-color);
+   font-size: 2em;
+   color: var(--secondary-font-color);
+
+}
+img{
+    display: none
+    width 40vw
+    height auto;
+}
+a{
+    display: block;
+}
